@@ -1,0 +1,253 @@
+# Task 1: employee_list.yaml
+Employee:
+
+  - Name: Ramesh
+  - Age: 32
+  - Department: IT
+  - skills:
+      - Python
+      - Docker
+  - address:
+      - Mumbai 40001
+  - Name: Priya
+  - Age: 28
+  - Department: HR
+  - skills:
+      - Communication
+      - Excel
+  - address:
+      - Pune -411001
+  - Name: Manish
+  - Age: 35
+  - Department: Sales
+  - skills:
+      - CRM
+      - Negotiation
+  - address:
+      - Delhi-110001
+
+
+# Task 2: movie_collection.yaml   
+
+---
+movie collection:
+  - Title: inception
+  - Director: Christopher Nolan
+  - year: 2010
+  - rating: 8.8
+  - Genres:
+      - sci-fi
+      - thriller
+  - cast:
+      - Leonardo as cobb
+      - joseph as Arthur
+  - Title: interstellar
+  - Director: Christopher Nolan
+  - year: 2014
+  - rating: 8.6
+  - Genres:
+      - sci-fi
+      - Drama
+  - cast:
+      - Matthew as cooper
+      - Anne as Amelia
+
+# Task 3: online_courses.yaml
+
+online courses:
+  - course name: python bootcamp
+  - Instructor: Johan
+  - price: 999
+  - tags:
+      - Python
+      - Beginner
+  - enrolled students:
+      - Amit
+      - Neha
+  - course name: DevOps Zero to hero
+  - Instructor: Devendra
+  - price: 1499
+  - tags:
+      - docker
+      - k8e
+      - AWS
+  - enrolled students:
+      - Ravi
+      - Sneha
+
+# Task 4: bank_accounts.yaml
+
+---
+bank courses:
+  - Name: Devendra
+  - Account number: 1234567890
+  - Account Type: saving
+  - balance: 50000
+  - IsActive: true/false
+  - Name: Aarti
+  - Account number: 9843544433
+  - Account Type: current
+  - balance: 125000
+  - IsActive: Inactive
+  - Name: Vishal
+  - Account number: 55656667696
+  - Account Type: saving
+  - balance: 10000
+  - IsActive: Active
+
+
+# Task 5: books_library.yaml
+# Description: Books data: Title, Author, ISBN, Genres (list), Availability (true/false).
+# Dummy Data:
+# -	Clean Code, Robert Martin, 9780132350884, [Programming], Available
+# -	Atomic Habits, James Clear, 9780735211292, [Self-help], Not Available
+# -	Deep Work, Cal Newport, 9781455586691, [Productivity, Focus], Available
+
+---
+books library:
+  - Title: clean code
+  - Author: Robert Martin
+  - ISBN: 9780132350884
+  - Genres: Programming
+  - Availability: Available
+  - Title: Atomic Habits
+  - Author: James clear
+  - ISBN: 9780735211292
+  - Genres: self-help
+  - Availability: Not Available
+  - Title: Deep work
+  - Author: call Newport
+  - ISBN: 9781455586691
+  - Genres:
+      - productivity
+      - Focus
+  - Availability: Available
+
+
+# Task 6: student_records.yaml
+# Description: Student records: Name, Roll no, Class, Subjects (list), Marks (nested dict).
+# Dummy Data:
+# -Ravi, Roll: 101, Class: 10A, Subjects: [Math, Science, English], Marks: {Math: 85, Sci: 90, Eng:
+# 88}
+# -Komal, Roll: 102, Class: 10B, Subjects: [Math, Hindi], Marks: {Math: 78, Hindi: 92}
+
+student records:
+  - Name: Ravi
+  - Roll no: 101
+  - class: 10A
+  - subject:
+      - Math
+      - science
+      - English
+  - Marks:
+      - Math: 85
+      - science: 90
+      - English: 88
+  - Name: Komal
+  - Roll no: 102
+  - class: 10B
+  - subject:
+      - Math
+      - Hindi
+  - Marks:
+      - Math: 78
+      - Hindi: 92
+
+
+# Task 7: ecommerce_orders.yaml
+# Description: Orders: Order ID, Buyer name, Products (list with name & qty), Total price, Payment Status.
+# Dummy Data:
+# - Order ID: 1001, Buyer: Aditi, Products: [{Shoes, 2}, {Watch, 1}], Total: 4500, Paid - Order ID: 1002, Buyer: Suresh, Products: [{T-shirt, 3}], Total: 1200, Pending
+
+---
+ecommerce order:
+  - order ID: 1001
+  - Buyer name: Aditi
+  - Products (list with name & qty):
+      - shoes
+      - 2
+  - Total price: 4500
+  - payment status: paid
+  - order ID: 1002
+  - Buyer name: Suresh
+  - Products (list with name & qty):
+      - T-shirt
+      - 3
+  - Total price: 1200
+  - payment status: pending
+
+# Task 8: product_inventory.yaml
+# Description: Products: SKU, Name, Category, Price, InStock (yes/no).
+# Dummy Data:
+# -	SKU001, Laptop, Electronics, 55000, In Stock
+# -	SKU002, Pen Drive, Accessories, 500, Out of Stock
+# -	SKU003, Chair, Furniture, 1800, In Stock
+
+---
+product inventory:
+  - SKU: SKU001
+  - Name: Laptop
+  - category: Electronics
+  - Price: 55000
+  - In Stock (yes/no): In Stock
+  - SKU: SKU002
+  - Name: Pen Drive
+  - category: Accessories
+  - Price: 500
+  - In Stock (yes/no): Out of Stock
+  - SKU: SKU003
+  - Name: chair
+  - category: Furniture
+  - Price: 1800
+  - In Stock (yes/no): In stock
+
+
+# Task 9: team_members.yaml
+# Description: Team members: Name, Role, Tech stack (list), Availability (true/false).
+# Dummy Data:
+# -	Devendra, Full Stack, [React, Django, Docker], Available
+# -	Shruti, QA Engineer, [Selenium, Postman], Not Available- Aryan, DevOps, [Terraform, Ansible], Available
+
+---
+team members:
+  - Name: Devendra
+  - Role: Full stack
+  - Tech stack:
+      - React
+      - Django
+      - Docker
+  - Availability(true/false): Available
+  - Name: Shruti
+  - Role: QA Engineer
+  - Tech stack:
+      - Selenium
+      - Postman
+  - Availability(true/false): Not Available
+  - Name: Aryan
+  - Role: DevOps
+  - Tech stack:
+      - Terraform
+  - Availability(true/false): Available
+
+
+# Task 10: weather_data.yaml
+# Description: Weather info: City name, Temperature, Humidity, Is_Raining (true/false).
+# Dummy Data:
+# -	Delhi, Temp: 35C, Humidity: 60%, Rain: No
+# -	Mumbai, Temp: 30C, Humidity: 80%, Rain: Yes
+# -	Jaipur, Temp: 38C, Humidity: 40%, Rain: No
+---
+
+weather data:
+  - City: Delhi
+  - Temperature: 35C
+  - Humidity: 60%
+  - Is_Raining (true/false): false
+  - City: Mumbai
+  - Temperature: 30C
+  - Humidity: 80%
+  - Is_Raining (true/false): true
+  - City: Jaipur
+  - Temperature: 38C
+  - Humidity: 40%
+  - Is_Raining (true/false): false
